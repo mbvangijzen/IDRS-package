@@ -24,6 +24,6 @@ IDRS comes with a set of preconditioners that has the unique feature that all pr
 
 These preconditioners can be combined with eachother, and they can of course also be applied to standard linear systems. User defined preconditioners are easy to add. 
 ## Are interfaces for standard matrix formats supplied?
-Yes, dense matrices in DENSE format, band matrices in Compressed Diagonal Storage (CDS) format, and sparse matrices in Compressed Row Storage (CRS) or Coordinate (COO) format can be simply converted to the matrix type that is used in IDRS by one simple subroutine call. After that the complete functionality of IDRS (solvers, preconditioners, parallelisation) is available.
+Yes, dense matrices in DENSE format, band matrices in Compressed Diagonal Storage (CDS) format, and sparse matrices in Compressed Row Storage (CRS) or Coordinate (COO) format can be converted to the matrix type that is used in IDRS by one simple function call. After that the complete functionality of IDRS (solvers, preconditioners, parallelisation) is available.
 ## With what kind of examples does IDRS come?
 IDRS comes with a wide range of test problems, in the standard formats, and with examples with user defined formats. Test problems range from academic (for example random and toeplitz matrices) to test problems from applications (acoustics, pagerank, ocean circulation, topology optimisation). They include both real and complex examples, and single linear systems, sequences of linear systems and multishift problems.
