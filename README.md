@@ -20,6 +20,7 @@ IDRS comes with a set of preconditioners that has the unique feature that all pr
 - Polynomial preconditioners (Chebyshev, Neumann,...);
 - (spectral) Deflation preconditioners;
 - Shift-and-Invert preconditioners.
+
 These preconditioners can be combined with eachother, and they can of course also be applied to standard linear systems. User defined preconditioners are easy to add. 
 ## Are interfaces for standard matrix formats supplied?
 Yes, dense matrices in DENSE format, band matrices in Compressed Diagonal Storage (CDS) format, and sparse matrices in Compressed Row Storage (CRS) or Coordinate (COO) format can be simply converted to the matrix type that is used in IDRS by one simple subroutine call. After that the complete functionality of IDRS (solvers, preconditioners, parallelisation) is available.
