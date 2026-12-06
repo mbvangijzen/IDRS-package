@@ -12,7 +12,7 @@ The package has implementations of the following algorithms:
 - QMRIDR(s): a robust algorithm that uses orthogonalisation conditions to compute new iteration vectors. QMRIDR(s) uses "quasy" minimisation of the residual norm: a procedure that mimics the optimal minimisation of the residual norm that is used in GMRES. The convergence is much smoother than for IDR(s). As long as the iteration number is smaller than s, QMRIDR(s) is equivalent to GMRES. However, QMRIDR(s) has extra overhead in memory and vector operations. Once the iterations number is larger than s, QMRIDR(s) can loosly be seen as restarted GMRES augmented with a restarting procedure that ensures finite termination.
 QMRIDR(s) is a flexible method, and can be used as an inner-outer iterative method. In the IDRS package, IDR(s) can be used as inner iterative method for performing preconditioning operations.
 
-Often sequences of shifted systems of the form $K+ \sigma C + \sigma^2 M) x=b$ have to be solved for multiple shifts sigma. For this type of problems, special "multishift" IDR methods are included in the package that can solve a sequence of shifted problems almost at the same cost as solving one linear system.
+Often sequences of shifted systems of the form $K+ \sigma C + \sigma^2 M) x=b$ have to be solved for multiple shifts $\sigma$. For this type of problems, special "multishift" IDR methods are included in the package that can solve a sequence of shifted problems almost at the same cost as solving one linear system.
 - Multishift IDR(s): multishift version of the standard IDR(s) algorithm. 
 - Multishift QMRIDR(s): multishift QMRIDR(s) version. Can use Multishift IDR(s) as inner iterative method.
 ## Which preconditioners are included in IDRS?
