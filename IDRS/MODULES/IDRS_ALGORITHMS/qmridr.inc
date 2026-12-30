@@ -40,6 +40,9 @@
    maxit=min(2*n,1000)
    if ( present(maximum_iterations) ) maxit = maximum_iterations
 
+   method = 1 ! idrs   
+   if ( present(variant) ) method = variant
+   
    in_s = 4
    if ( present(inner_s) ) in_s = inner_s
    if ( in_s < 1 ) stop "Illegal value for parameter inner_s"
