@@ -42,6 +42,9 @@
    maxit=min(2*n,1000)
    if ( present(maximum_iterations) ) maxit = maximum_iterations
 
+   method = 1 ! msqmridr   
+   if ( present(variant) ) method = variant
+   
    in_s=0
    if ( present(inner_s) ) in_s = inner_s
    if ( in_s < 0 ) stop "Illegal value for parameter inner_s"
@@ -52,8 +55,6 @@
 
    in_it=0
    if ( present(inner_iterations) ) in_it = inner_iterations
-
-   method = 1 ! msqmridr
 
 ! Initialize the output variables
    out_flag       = present(flag)
